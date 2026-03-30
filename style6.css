@@ -1,0 +1,8 @@
+div {
+    display: inline-block;
+    height: 200px;  /* height not apply on display inline */
+    width: 200px;   /* width not apply on display inline */
+    background-color: aqua;
+    border: 5px solid red;
+    margin:5px;   /* margin not apply on display inline */
+}

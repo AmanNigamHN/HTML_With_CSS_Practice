@@ -1,0 +1,26 @@
+h1{
+    background-color: aqua;
+    border: 5px solid red;
+    width:30%
+}
+#outer {
+    height:400px;
+    width:400px;
+    background-color: aqua;
+    border: 5px solid red;
+    margin:5px;
+}
+/* #inner {
+    height:100px;
+    width:100px;
+    background-color: rgb(25, 0, 255);
+    border: 5px solid rgb(0, 255, 85);
+    margin:5px;
+} */
+#inner {
+    height:30%;
+    width:30%;
+    background-color: rgb(25, 0, 255);
+    border: 5px solid rgb(0, 255, 85);
+    margin-left:40%;
+}

@@ -1,0 +1,50 @@
+// not to run only for reading data //
+
+
+{/* <scripttype = " text/javascript "> document.getElementById("demo").innerHTML = "My First JavaScript"; </script> */}
+
+{/* <head> <!-- Other Header Tags --> <scripttype="text/javascript" src="myScript.js"></script> </head> */}
+
+{/* <body> <script type="text/javascript" src="myScript.js"></script> ... <!-- HTML CODE --> ... </body> */}
+
+{/* <body> … <!-- HTML CODE --> ... <scripttype="text/javascript" src="myScript.js"></script> </body> */}
+
+{/* <body> <h1 id="heading"> Hello World !</h1> <scripttype="text/javascript"> document.getElementById("heading").innerHTML = "Bye JavaScript!"; </script> </body> */}
+
+{/* <script type="text/javascript"> document.getElementById("heading").innerHTML = "Bye JavaScript!"; </script> <noscript> Sorry, your browser does not support JavaScript!</noscript> */}
+
+{/* <scripttype = " text/javascript " src= " myScript.js "> </script> */}
+
+// html -----> xhtml
+
+// <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "DTD/xhtml1-transitional.dtd"> <html xmlns="http://www.w3.org/1999/xhtml"> <head> <title>Title of document</title> </head> <body> < -- Content -- > </body> </html>
+
+{/* <table border=1> <thead> <tr> <th>Column 1</th> <th>Column 2</th> <th>Column 3 </th> </tr> </thead> <tbody> <tr> <td>Row 1, cell 1</td> <td>Row 1, cell 2</td> <td>Row 1, cell 3</td> </tr> <tr> <td>Row 2, cell 1</td> <td>Row 2, cell 2</td> <td>Row 2, cell 3</td> </tr> </tbody> <tfoot> <tr> <th>Column 1</th> <th>Column 2</th> <th>Column 3 </th> </tr> </tfoot> </table> */}
+
+// caption tag in table to add caption
+
+
+// <formaction="/index.html"> <label for="fname">First name:</label> <input type="text" id="fname" name="firstname"> <br> <label for="lname">Last name:</label> <input type="text"  id="lname" name="lastname"> <br><br> <input type="submit" value="Submit"> </form>
+
+// <formaction="/index.html"method="post">…. </form>
+
+// <formaction="/index.html"> <label for="fname"> Full Name: </label> <input type="text" id="fname" name="fullname"> <input type="submit" value="Submit"> </form>
+
+{/* <form action="/index.html"method="GET"></form> */}
+
+{/* <form action="/index.html"method="POST"></form> */}
+
+{/* <form action="/index.html"> <label for="fname"> Full Name: </label> <input type="text" id="fname" name="fname"> <input type="submit" value="Submit as User"> <input type="submit"formaction="/index2.html"value="Submit as Admin"> </form> */}
+
+
+// type attribute in forms type="" in input in forms use
+
+// ●submit ●email ●password ●date ●number ●range ●URL ●checkbox ●radio ●hidden ●time
+
+{/* <form method="post" action=""> <fieldset> <legend>REGISTRATION FORM</legend> </fieldset> </form>
+
+<form method="post" action=""> <fieldset> <legend>REGISTRATION FORM</legend> </fieldset> </form>
+
+<div> <p>Gender</p> <input type="radio" name="gender" value="male"> Male<br> <input type="radio" name="gender" value="female"> Female<br> <input type="radio" name="gender" value="other"> Other </div>
+
+HTML :<form method="post" action=""> <fieldset> <legend>REGISTRATION FORM</legend> </fieldset> </form> Browser : Adding first name and last name entry Put this code inside the fieldset tag Usinginput type = “text” HTML :<div> <label for="fname">First Name</label> <br> <input type="text" id= "fname" required > </div> <div> <br> <label for="lname">Last Name</label> <br> <input type="text" id= "lname"  > </div> Browser : 1Adding Gender Radio options Use radio buttons HTML :<div> <p>Gender</p> <input type="radio" name="gender" value="male"> Male<br> <input type="radio" name="gender" value="female"> Female<br> <input type="radio" name="gender" value="other"> Other </div> Browser : Adding email input HTML :<div> <br> <label for="mail">Email</label> <br> <input type="email" id= "mail" required placeholder="abc@gmail.com"> </div> Browser : 2Adding text area box In the expected text box there is also placeholder <div> <br> <textarea placeholder="Tell us about yourself..." rows="4" cols="30"></textarea> </div> Browser : Adding the submit button In the expected form , submit button is outside the fieldset box HTML :<input type="submit" autofocus> Browser : ❖Finally got the expected resultant form. ❖For complete HTML code refer next doc. 3 */}

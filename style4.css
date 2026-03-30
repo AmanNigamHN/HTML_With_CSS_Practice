@@ -1,0 +1,31 @@
+#outer {
+    height: 200px;
+    width: 80px;
+    border: 2px solid black;
+    padding-left: 5px;
+    padding-top: 5px;
+}
+#inner1 {
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-color: red;
+    margin: 5px;
+}
+#inner2 {
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-color: yellow;
+    margin: 5px;
+}
+#inner3 {
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-color: greenyellow;
+    margin: 5px;
+}

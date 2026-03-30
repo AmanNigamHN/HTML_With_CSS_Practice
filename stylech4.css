@@ -1,0 +1,35 @@
+/* div {
+    height: 200px;
+    width: 200px;
+    background-color: rgba(0, 255, 0, 0.5);
+}
+
+#opacity {
+    background-color: aqua;
+    opacity: 0.5;
+} */
+
+/* div {
+    height: 200px;
+    width: 200px;
+    background-color: aqua;
+    transition: 2s;
+}
+
+div:hover {
+    background-color: blue;
+    border-radius: 50%;
+} */
+
+div {
+    height: 100px;
+    width: 100px;
+    background-color: brown;
+    margin: 0 auto;
+    margin-top: 10px;
+    transition: margin-top 1s ease-in 0.5s;
+}
+
+div:hover {
+    margin-top: 500px;
+}

@@ -1,0 +1,82 @@
+#smily {
+    height: 500px;
+    width: 500px;
+    background-color: antiquewhite;
+    border: 2px solid red;
+    border-radius: 50%;
+}
+
+#eyes1 {
+    height: 150px;
+    width: 150px;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 50%;
+    position: absolute;
+    left: 80px;
+    top: 80px;
+}
+
+#eyes2 {
+    height: 150px;
+    width: 150px;
+    background-color:white;
+    border: 2px solid black;
+    border-radius: 50%;
+    position: absolute;
+    left: 280px;
+    top: 80px;
+}
+
+#eyes3 {
+    height: 80px;
+    width: 80px;
+    background-color:black;
+    border: 2px solid black;
+    border-radius: 50%;
+    position: absolute;
+    left: 120px;
+    top: 150px;
+}
+
+#eyes4 {
+    height: 80px;
+    width: 80px;
+    background-color:black;
+    border: 2px solid black;
+    border-radius: 50%;
+    position: absolute;
+    left: 320px;
+    top: 150px;
+}
+
+#mouth {
+    height: 150px;
+    width: 350px;
+    background-color: red;
+    border: 2px solid black;
+    border-bottom-left-radius: 190px;
+    border-bottom-right-radius: 190px;
+    text-align: CENTER;
+    position: relative;
+    left: 75px; 
+    top: 300px; 
+}
+
+H4 {
+    color: white;
+  }
+
+#teeth {
+    height: 80px;
+    width: 280px;
+    background-color: white;
+    border: 2px das black;
+    border-bottom-left-radius: 190px;
+    border-bottom-right-radius: 190px;
+    text-align: CENTER;
+    position: relative;
+    left: 110px; 
+    top: 180px;  
+    text-align: center; 
+}

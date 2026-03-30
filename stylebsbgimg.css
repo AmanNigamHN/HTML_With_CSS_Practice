@@ -1,0 +1,7 @@
+div {
+    height: 200px;
+    width: 200px;
+    background-color: aqua;
+    border: 2px solid red;
+    box-shadow: 2px 2px 10px greenyellow;
+}
